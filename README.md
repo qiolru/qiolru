@@ -48,7 +48,7 @@
 
 <p align="center";><a href="https://github.com/sacrificialwill">♡ their profile ♡</a></p>
    <p align="center">
-    
+<p align="center"><img src="https://i.imgur.com/gJRNmI5.png" width="300" title="hover text"></p>
   </p>
   
 <p align="center"><img src="https://i.imgur.com/yMvmp4z.png" width="500" title="hover text"></p>
