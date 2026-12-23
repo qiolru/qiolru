@@ -89,5 +89,7 @@
 <p align="center">
   i'm always keen on making new friends, especially those i share an interest with
    </p>
+<p align="center"><img src="https://i.imgur.com/7fELguR.png" width="500" title="hover text"></p>
+  </p>
 
 <p align="center";><a href="https://www.tumblr.com/blog/ossyria">tumblr</a> ⋆ <a href="https://x.com/qiolrv">twitter</a></p>
